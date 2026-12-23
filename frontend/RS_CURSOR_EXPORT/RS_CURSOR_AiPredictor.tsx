@@ -1,6 +1,6 @@
 /**
  * RS_CURSOR — AI Academic Grade & Risk Predictor (full component)
- * Save as: src/components/shared/AiPredictor.tsx (adjust import paths if your folders differ)
+ * Save a as: src/components/shared/AiPredictor.tsx (adjust import paths if your folders differ)
  */
 import React, { useId, useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
